@@ -128,7 +128,7 @@ app:
 httpbin:
   image:
     repository: kong/httpbin
-    tag: "0.2.3"
+    tag: "0.3.0"
     pullPolicy: IfNotPresent
   imagePullSecrets: []
   securityContext: {}
