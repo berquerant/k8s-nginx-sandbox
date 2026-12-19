@@ -98,8 +98,8 @@ app:
   conf:
     # app.conf.requirements -- Python requirements
     requirements: |
-      uvicorn==0.54.0
-      fastapi==0.162.5
+      uvicorn==0.58.0
+      fastapi==0.168.1
     # app.conf.main -- Main script
     main: |
       from fastapi import FastAPI
