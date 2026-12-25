@@ -21,6 +21,7 @@
       "groupName": "pypi"
     },
     {
+      "groupName": "docker({{updateType}})",
       "addLabels": [
         "docker"
       ],
