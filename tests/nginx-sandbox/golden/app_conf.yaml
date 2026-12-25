@@ -398,7 +398,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: "python:3.15.2"
+          image: "python:3.15.3"
           imagePullPolicy: IfNotPresent
           securityContext:
             {}
@@ -475,7 +475,7 @@ spec:
     spec:
       containers:
         - name: bastion
-          image: "curlimages/curl:8.23.0"
+          image: "curlimages/curl:8.24.0"
           imagePullPolicy: IfNotPresent
           securityContext:
             {}
@@ -525,7 +525,7 @@ spec:
     spec:
       containers:
         - name: httpbin
-          image: "kong/httpbin:0.2.3"
+          image: "kong/httpbin:0.3.0"
           imagePullPolicy: IfNotPresent
           securityContext:
             {}
@@ -586,7 +586,7 @@ spec:
     spec:
       initContainers:
         - name: nginx-syntax
-          image: "nginx:1.31.8"
+          image: "nginx:1.31.10"
           imagePullPolicy: IfNotPresent
           securityContext:
             {}
@@ -606,7 +606,7 @@ spec:
               mountPath: /tmp
       containers:
         - name: nginx
-          image: "nginx:1.31.8"
+          image: "nginx:1.31.10"
           imagePullPolicy: IfNotPresent
           securityContext:
             {}
@@ -697,7 +697,7 @@ spec:
           done
   containers:
     - name: curl
-      image: "curlimages/curl:8.23.0"
+      image: "curlimages/curl:8.24.0"
       command:
         - sh
       args:
@@ -745,7 +745,7 @@ spec:
     spec:
       containers:
         - name: nginx-syntax-check
-          image: "nginx:1.31.8"
+          image: "nginx:1.31.10"
           imagePullPolicy: IfNotPresent
           securityContext:
             {}
