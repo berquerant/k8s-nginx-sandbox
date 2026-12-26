@@ -7,35 +7,34 @@
     "tests/**"
   ],
   "platformAutomerge": false,
-  "baseBranches": [
+  "baseBranchPatterns": [
     "main"
   ],
   "packageRules": [
     {
+      "description": "Group non-major PyPI dependencies managed in values.yaml",
       "addLabels": [
         "python"
+      ],
+      "matchManagers": [
+        "custom.regex"
       ],
       "matchDatasources": [
         "pypi"
       ],
-      "groupName": "pypi"
-    },
-    {
-      "groupName": "docker({{updateType}})",
-      "addLabels": [
-        "docker"
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
       ],
-      "matchDatasources": [
-        "docker"
-      ]
+      "groupName": "pypi({{updateType}})"
     }
   ],
   "customManagers": [
     {
       "customType": "regex",
       "description": "Manage python dependencies",
-      "fileMatch": [
-        "^charts/nginx-sandbox/values.yaml$"
+      "managerFilePatterns": [
+        "/^charts/nginx-sandbox/values.yaml$/"
       ],
       "matchStrings": [
         "      (?<depName>.*)==(?<currentValue>.*)"
